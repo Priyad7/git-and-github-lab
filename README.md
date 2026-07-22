@@ -1,2 +1,2 @@
 # Sales import
-This folder contains our sales
+This folder contains our daily sales, and some analytics
